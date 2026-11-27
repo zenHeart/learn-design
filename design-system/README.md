@@ -9,7 +9,7 @@ This workstream inventories the current CSS custom properties and Vue component 
 - `inventory/components.json` records component names, logical paths, line counts, and trivially extractable prop names.
 - `inventory/report.md` is a generated comparison report with variable categories and component tables.
 - `inventory/duplication-analysis.md` interprets only the generated inventory data and identifies overlap and extraction candidates.
-- `tokens/tokens.css` and `tokens/tokens.json` are the unified design-token draft (40 tokens), converged from both apps' actual values.
+- `tokens/tokens.css` and `tokens/tokens.json` are the unified design-token draft (41 tokens), converged from both apps' actual values.
 - `tokens/rationale.md` records, per token, which app each value came from and why — any single choice can be flipped from that table.
 - `roadmap.md` is the component-extraction roadmap: layering, extraction order, interface conventions, docs organization, and the additive migration path for both apps.
 

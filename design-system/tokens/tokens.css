@@ -15,6 +15,7 @@
   --ink-muted: #716D64;
   --ink-3: #A9A398;
   --idle: #a9a398;
+  --idle-bg: #EFEDE7;
   --accent: #C1613B;
   --accent-ink: #93472A;
   --accent-bg: #F8EAE1;
@@ -60,6 +61,7 @@
     --ink-muted: #AAA59B;
     --ink-3: #7D786D;
     --idle: #8a857a;
+    --idle-bg: #2C2A25;
     --accent: #D97A4E;
     --accent-ink: #F0A87C;
     --accent-bg: #3A2418;
@@ -97,6 +99,7 @@
   --ink-muted: #AAA59B;
   --ink-3: #7D786D;
   --idle: #8a857a;
+  --idle-bg: #2C2A25;
   --accent: #D97A4E;
   --accent-ink: #F0A87C;
   --accent-bg: #3A2418;

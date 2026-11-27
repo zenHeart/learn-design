@@ -13,7 +13,7 @@ Two renames break the prefix pattern and are value-matched instead:
 
 ## Canonical-value rule
 
-Where both apps define a token, **bench-web's value is canonical** in this draft. Reasons: workflow/Bench is the primary product line; bench's values trace to a documented design revision (its `styles.css` cites the workflow repo's design-system document, §01/§10); content-web's dark block shows independent drift and its codebase carries stale aliases from a previous naming scheme (see the inventory analysis). Content-web's variants are recorded in the table below — flipping any row is a one-line change in `tokens.css` / `tokens.json`.
+Where both apps define a token, **bench-web's value is canonical** in this draft. Reasons: workflow/Bench is the primary product line; bench's values trace to a documented design revision (its `styles.css` cites the workflow repo's design-system document, §01/§10 — per the header comment in bench-web's `styles.css`; external context, not scan output); content-web's dark block shows independent drift and its codebase carries stale aliases from a previous naming scheme (see the inventory analysis). Content-web's variants are recorded in the table below — flipping any row is a one-line change in `tokens.css` / `tokens.json`.
 
 Difference types in the table:
 
@@ -35,6 +35,7 @@ Difference types in the table:
 | `--ink-muted` | `--color-ink-muted` | — | #716D64 | #AAA59B | — | — | Bench 独有（第四级墨色） |
 | `--ink-3` | `--color-idle` | `--ink-3` | #A9A398 | #7D786D | #a9a398 | #7d786d | 格式（改名见上） |
 | `--idle` | — | `--idle` | — | — | #a9a398 | #8a857a | Content 独有 |
+| `--idle-bg` | `--color-idle-bg` | `--idle-bg` | #EFEDE7 | #2C2A25 | #efede7 | #2c2a25 | 格式 |
 | `--accent` | `--color-accent` | `--accent` | #C1613B | #D97A4E | #c1613b | #d97a4e | 格式 |
 | `--accent-ink` | `--color-accent-ink` | `--accent-ink` | #93472A | #F0A87C | #93472a | #f0a87c | 格式 |
 | `--accent-bg` | `--color-accent-bg` | `--accent-bg` | #F8EAE1 | #3A2418 | #f8eae1 | #3a2418 | 格式 |
