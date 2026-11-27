@@ -7,6 +7,7 @@ Status: **draft**, 2026-11-27. Inputs: `inventory/report.md` (reproducible scan)
 - Two Vue 3 + Vite apps (bench-web on Tailwind v4 `@theme`, content-web on hand-written CSS) share one warm paper-like palette under two naming conventions, and share **functional** component groups (panels/drawers, forms, metric surfaces, navigation, lists) with almost no shared component names.
 - bench-web's tokens trace to a workflow-repo design document (`docs/design-system/` in the workflow repo). That document stays the bench-local reference; this workstream is the **cross-product** source for tokens and shared components, and the two must be reconciled at charter time rather than silently forked.
 - Precedent checked and rejected: the `zen-ui` repo (2018 Vue component experiment, untouched for 8 years) — reviving it costs more than building on this inventory.
+- Context note: the framing in this section (Tailwind v4 `@theme`, the workflow design document, the `zen-ui` precedent, the dark-mode mechanism) comes from the two apps' repositories and project history, not from the inventory scan; scan-derived claims cite `inventory/` files.
 
 ## Layering (following mature open-source component libraries)
 
@@ -45,7 +46,7 @@ Each extraction is one PR per app pair: shared component lands first, then each 
 
 ## Migration path for the two apps (additive first)
 
-1. **Adopt `tokens.css` additively** — each app loads the unified tokens alongside its own; nothing is renamed, nothing changes visually (unified names are new in both apps).
+1. **Adopt `tokens.css` additively** — each app loads the unified tokens alongside its own and nothing is renamed, but the two apps differ. In bench-web the unified names are genuinely new (bench uses `--color-*` / `--font-*`), so the file can load in any order without collisions and nothing changes visually. In content-web the unified names are its own existing names, so `tokens.css` must load *before* content's own `styles.css`, letting the existing definitions win — also visually neutral, with the unified file acting as the fallback layer. Loading it after would silently overwrite the ten dark-drifted pairs and the font stacks; adopting the unified values is step 2's deliberate decision, not a load-order accident.
 2. **Alias bridge** — point each app's existing names at the unified ones (bench `@theme`: `--color-accent: var(--accent);`; content mostly already uses the unified names and only aligns its drifted dark values when ready). Old names keep working; rendering is preserved by construction — for bench `--color-idle`, alias to `--ink-3` (its value twin), not `--idle`.
 3. **Component-by-component adoption** in the extraction order above.
 4. **Remove aliases** once an app's usages of an old name reach zero (checkable by re-running the inventory scan).
