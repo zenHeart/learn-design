@@ -1,0 +1,122 @@
+/* Unified design tokens — DRAFT (2026-11-27).
+   Canonical values are bench-web's where both apps define a token;
+   content-web variants and per-token provenance: see rationale.md.
+   Data source: ../inventory/variables.json (regenerable via scan.mjs). */
+
+:root {
+  color-scheme: light;
+  --page: #FAF9F6;
+  --card: #FFFFFF;
+  --card-raised: #F3F1EB;
+  --hairline: rgba(33, 32, 28, 0.10);
+  --hairline-strong: rgba(33, 32, 28, 0.20);
+  --ink: #21201C;
+  --ink-2: #6B675E;
+  --ink-muted: #716D64;
+  --ink-3: #A9A398;
+  --idle: #a9a398;
+  --accent: #C1613B;
+  --accent-ink: #93472A;
+  --accent-bg: #F8EAE1;
+  --cool: #5C7A6B;
+  --cool-bg: #E7EEE9;
+  --ok: #5C7A4A;
+  --ok-bg: #EAEFE2;
+  --warn: #C1813B;
+  --warn-bg: #F8EFE1;
+  --danger: #B54A3F;
+  --danger-bg: #F7E4E0;
+  --f-display: Georgia, "Source Serif 4", "Songti SC", "Noto Serif CJK SC", serif;
+  --f-mono: "SF Mono", ui-monospace, Menlo, "Cascadia Mono", "Roboto Mono", monospace;
+  --f-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --text-body: 1rem;
+  --text-caption: 0.8125rem;
+  --text-label: 0.875rem;
+  --text-section: 1.125rem;
+  --heat-0: #ECEAE4;
+  --heat-1: #CFE0C3;
+  --heat-2: #A7C78F;
+  --heat-3: #7AA35E;
+  --heat-4: #4F7A38;
+  --meter-color: var(--ok);
+  --model-llm: #7a6b5b;
+  --model-image: #ad6549;
+  --model-video: #587987;
+  --model-speech: #8a6d8f;
+  --model-local: #756f64;
+  --model-human: #aaa398;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #1C1B17;
+    --card: #242320;
+    --card-raised: #2C2A25;
+    --hairline: rgba(237, 234, 227, 0.10);
+    --hairline-strong: rgba(237, 234, 227, 0.20);
+    --ink: #EDEAE3;
+    --ink-2: #B5B0A6;
+    --ink-muted: #AAA59B;
+    --ink-3: #7D786D;
+    --idle: #8a857a;
+    --accent: #D97A4E;
+    --accent-ink: #F0A87C;
+    --accent-bg: #3A2418;
+    --cool: #7FA695;
+    --cool-bg: #1E2C27;
+    --ok: #8FB47A;
+    --ok-bg: #20281B;
+    --warn: #E0A25C;
+    --warn-bg: #332711;
+    --danger: #E07A6C;
+    --danger-bg: #3A2019;
+    --heat-0: #2A2A27;
+    --heat-1: #2F4A26;
+    --heat-2: #3F6A30;
+    --heat-3: #5A8F44;
+    --heat-4: #86C06A;
+    --model-llm: #ab9480;
+    --model-image: #d17e5d;
+    --model-video: #7fa1ae;
+    --model-speech: #ad8bb2;
+    --model-local: #a49d91;
+    --model-human: #817b70;
+  }
+}
+
+.dark {
+  color-scheme: dark;
+  --page: #1C1B17;
+  --card: #242320;
+  --card-raised: #2C2A25;
+  --hairline: rgba(237, 234, 227, 0.10);
+  --hairline-strong: rgba(237, 234, 227, 0.20);
+  --ink: #EDEAE3;
+  --ink-2: #B5B0A6;
+  --ink-muted: #AAA59B;
+  --ink-3: #7D786D;
+  --idle: #8a857a;
+  --accent: #D97A4E;
+  --accent-ink: #F0A87C;
+  --accent-bg: #3A2418;
+  --cool: #7FA695;
+  --cool-bg: #1E2C27;
+  --ok: #8FB47A;
+  --ok-bg: #20281B;
+  --warn: #E0A25C;
+  --warn-bg: #332711;
+  --danger: #E07A6C;
+  --danger-bg: #3A2019;
+  --heat-0: #2A2A27;
+  --heat-1: #2F4A26;
+  --heat-2: #3F6A30;
+  --heat-3: #5A8F44;
+  --heat-4: #86C06A;
+  --model-llm: #ab9480;
+  --model-image: #d17e5d;
+  --model-video: #7fa1ae;
+  --model-speech: #ad8bb2;
+  --model-local: #a49d91;
+  --model-human: #817b70;
+}
