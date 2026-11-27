@@ -1,0 +1,861 @@
+{
+  "generatedBy": "design-system/inventory/scan.mjs",
+  "apps": {
+    "bench-web": [
+      {
+        "name": "App",
+        "path": "bench-web/App.vue",
+        "lineCount": 370,
+        "props": []
+      },
+      {
+        "name": "ChatComposer",
+        "path": "bench-web/components/chat/ChatComposer.vue",
+        "lineCount": 150,
+        "props": []
+      },
+      {
+        "name": "ChatMessage",
+        "path": "bench-web/components/chat/ChatMessage.vue",
+        "lineCount": 113,
+        "props": []
+      },
+      {
+        "name": "ChatThread",
+        "path": "bench-web/components/chat/ChatThread.vue",
+        "lineCount": 52,
+        "props": []
+      },
+      {
+        "name": "DeviceRuntimeList",
+        "path": "bench-web/components/DeviceRuntimeList.vue",
+        "lineCount": 32,
+        "props": []
+      },
+      {
+        "name": "DiagramEditor",
+        "path": "bench-web/components/diagrams/DiagramEditor.vue",
+        "lineCount": 45,
+        "props": []
+      },
+      {
+        "name": "MermaidCanvas",
+        "path": "bench-web/components/diagrams/MermaidCanvas.vue",
+        "lineCount": 97,
+        "props": []
+      },
+      {
+        "name": "DocsNavigation",
+        "path": "bench-web/components/docs/DocsNavigation.vue",
+        "lineCount": 272,
+        "props": []
+      },
+      {
+        "name": "MarkdownDocument",
+        "path": "bench-web/components/docs/MarkdownDocument.vue",
+        "lineCount": 561,
+        "props": []
+      },
+      {
+        "name": "FlywheelPanel",
+        "path": "bench-web/components/flywheel/FlywheelPanel.vue",
+        "lineCount": 112,
+        "props": []
+      },
+      {
+        "name": "MachineRuntimeCard",
+        "path": "bench-web/components/MachineRuntimeCard.vue",
+        "lineCount": 166,
+        "props": []
+      },
+      {
+        "name": "NativeAgentRuns",
+        "path": "bench-web/components/NativeAgentRuns.vue",
+        "lineCount": 33,
+        "props": []
+      },
+      {
+        "name": "NativeRobotActivities",
+        "path": "bench-web/components/NativeRobotActivities.vue",
+        "lineCount": 23,
+        "props": []
+      },
+      {
+        "name": "OperationsChart",
+        "path": "bench-web/components/operations/OperationsChart.vue",
+        "lineCount": 101,
+        "props": []
+      },
+      {
+        "name": "TaskQualityPanel",
+        "path": "bench-web/components/operations/TaskQualityPanel.vue",
+        "lineCount": 108,
+        "props": []
+      },
+      {
+        "name": "AgentQuotaLink",
+        "path": "bench-web/components/providers/AgentQuotaLink.vue",
+        "lineCount": 19,
+        "props": []
+      },
+      {
+        "name": "ProviderPanel",
+        "path": "bench-web/components/providers/ProviderPanel.vue",
+        "lineCount": 120,
+        "props": []
+      },
+      {
+        "name": "QuotaMeter",
+        "path": "bench-web/components/providers/QuotaMeter.vue",
+        "lineCount": 26,
+        "props": []
+      },
+      {
+        "name": "BridgePanel",
+        "path": "bench-web/components/resources/BridgePanel.vue",
+        "lineCount": 181,
+        "props": []
+      },
+      {
+        "name": "BridgeSessionPanel",
+        "path": "bench-web/components/resources/BridgeSessionPanel.vue",
+        "lineCount": 186,
+        "props": []
+      },
+      {
+        "name": "ProjectActivityList",
+        "path": "bench-web/components/resources/ProjectActivityList.vue",
+        "lineCount": 80,
+        "props": []
+      },
+      {
+        "name": "RuntimeProjectList",
+        "path": "bench-web/components/resources/RuntimeProjectList.vue",
+        "lineCount": 25,
+        "props": []
+      },
+      {
+        "name": "RuntimeResourceDetail",
+        "path": "bench-web/components/resources/RuntimeResourceDetail.vue",
+        "lineCount": 51,
+        "props": []
+      },
+      {
+        "name": "RuntimeSessionRow",
+        "path": "bench-web/components/resources/RuntimeSessionRow.vue",
+        "lineCount": 25,
+        "props": []
+      },
+      {
+        "name": "WorkflowAgentPanel",
+        "path": "bench-web/components/resources/WorkflowAgentPanel.vue",
+        "lineCount": 162,
+        "props": []
+      },
+      {
+        "name": "ResponsibilityTree",
+        "path": "bench-web/components/ResponsibilityTree.vue",
+        "lineCount": 75,
+        "props": []
+      },
+      {
+        "name": "RuntimeSignal",
+        "path": "bench-web/components/RuntimeSignal.vue",
+        "lineCount": 56,
+        "props": []
+      },
+      {
+        "name": "NavList",
+        "path": "bench-web/components/shell/NavList.vue",
+        "lineCount": 34,
+        "props": []
+      },
+      {
+        "name": "SchedulerStatusLine",
+        "path": "bench-web/components/tasks/SchedulerStatusLine.vue",
+        "lineCount": 46,
+        "props": []
+      },
+      {
+        "name": "TaskAcceptanceForm",
+        "path": "bench-web/components/tasks/TaskAcceptanceForm.vue",
+        "lineCount": 44,
+        "props": []
+      },
+      {
+        "name": "TaskClarificationForm",
+        "path": "bench-web/components/tasks/TaskClarificationForm.vue",
+        "lineCount": 41,
+        "props": []
+      },
+      {
+        "name": "TaskRecoveryForm",
+        "path": "bench-web/components/tasks/TaskRecoveryForm.vue",
+        "lineCount": 41,
+        "props": []
+      },
+      {
+        "name": "TaskRunStatus",
+        "path": "bench-web/components/tasks/TaskRunStatus.vue",
+        "lineCount": 20,
+        "props": []
+      },
+      {
+        "name": "WorkboardOverview",
+        "path": "bench-web/components/tasks/WorkboardOverview.vue",
+        "lineCount": 161,
+        "props": []
+      },
+      {
+        "name": "WorkboardSignal",
+        "path": "bench-web/components/tasks/WorkboardSignal.vue",
+        "lineCount": 21,
+        "props": []
+      },
+      {
+        "name": "BenchPageHeader",
+        "path": "bench-web/components/ui/BenchPageHeader.vue",
+        "lineCount": 24,
+        "props": []
+      },
+      {
+        "name": "BenchViewBar",
+        "path": "bench-web/components/ui/BenchViewBar.vue",
+        "lineCount": 17,
+        "props": []
+      },
+      {
+        "name": "BenchViewTabs",
+        "path": "bench-web/components/ui/BenchViewTabs.vue",
+        "lineCount": 42,
+        "props": []
+      },
+      {
+        "name": "CloseButton",
+        "path": "bench-web/components/ui/CloseButton.vue",
+        "lineCount": 17,
+        "props": []
+      },
+      {
+        "name": "MetricCard",
+        "path": "bench-web/components/ui/MetricCard.vue",
+        "lineCount": 12,
+        "props": []
+      },
+      {
+        "name": "SegmentedControl",
+        "path": "bench-web/components/ui/SegmentedControl.vue",
+        "lineCount": 15,
+        "props": []
+      },
+      {
+        "name": "SideDrawer",
+        "path": "bench-web/components/ui/SideDrawer.vue",
+        "lineCount": 57,
+        "props": []
+      },
+      {
+        "name": "DocsView",
+        "path": "bench-web/components/views/DocsView.vue",
+        "lineCount": 320,
+        "props": []
+      },
+      {
+        "name": "OperationsView",
+        "path": "bench-web/components/views/OperationsView.vue",
+        "lineCount": 247,
+        "props": []
+      },
+      {
+        "name": "PlansView",
+        "path": "bench-web/components/views/PlansView.vue",
+        "lineCount": 67,
+        "props": []
+      },
+      {
+        "name": "ResourcesView",
+        "path": "bench-web/components/views/ResourcesView.vue",
+        "lineCount": 294,
+        "props": []
+      },
+      {
+        "name": "WorkboardView",
+        "path": "bench-web/components/views/WorkboardView.vue",
+        "lineCount": 140,
+        "props": []
+      },
+      {
+        "name": "WorkspaceView",
+        "path": "bench-web/components/views/WorkspaceView.vue",
+        "lineCount": 28,
+        "props": []
+      },
+      {
+        "name": "WorkboardCockpit",
+        "path": "bench-web/components/workboard/WorkboardCockpit.vue",
+        "lineCount": 204,
+        "props": []
+      }
+    ],
+    "content-web": [
+      {
+        "name": "App",
+        "path": "content-web/App.vue",
+        "lineCount": 333,
+        "props": []
+      },
+      {
+        "name": "AssetInspector",
+        "path": "content-web/components/assets/AssetInspector.vue",
+        "lineCount": 868,
+        "props": []
+      },
+      {
+        "name": "AssetNavigator",
+        "path": "content-web/components/assets/AssetNavigator.vue",
+        "lineCount": 62,
+        "props": []
+      },
+      {
+        "name": "AssetReferencePicker",
+        "path": "content-web/components/assets/AssetReferencePicker.vue",
+        "lineCount": 90,
+        "props": []
+      },
+      {
+        "name": "AssetWorkbench",
+        "path": "content-web/components/AssetWorkbench.vue",
+        "lineCount": 134,
+        "props": []
+      },
+      {
+        "name": "BatchWorkbench",
+        "path": "content-web/components/BatchWorkbench.vue",
+        "lineCount": 139,
+        "props": []
+      },
+      {
+        "name": "CapabilityCanvas",
+        "path": "content-web/components/capability/CapabilityCanvas.vue",
+        "lineCount": 175,
+        "props": []
+      },
+      {
+        "name": "CapabilityNavigator",
+        "path": "content-web/components/capability/CapabilityNavigator.vue",
+        "lineCount": 111,
+        "props": []
+      },
+      {
+        "name": "CapabilityOverview",
+        "path": "content-web/components/capability/CapabilityOverview.vue",
+        "lineCount": 155,
+        "props": []
+      },
+      {
+        "name": "ChannelDebugConsole",
+        "path": "content-web/components/capability/ChannelDebugConsole.vue",
+        "lineCount": 240,
+        "props": []
+      },
+      {
+        "name": "DebugConsoleForm",
+        "path": "content-web/components/capability/DebugConsoleForm.vue",
+        "lineCount": 317,
+        "props": []
+      },
+      {
+        "name": "DebugConsoleResult",
+        "path": "content-web/components/capability/DebugConsoleResult.vue",
+        "lineCount": 396,
+        "props": []
+      },
+      {
+        "name": "DistributionCapabilityCatalog",
+        "path": "content-web/components/capability/DistributionCapabilityCatalog.vue",
+        "lineCount": 140,
+        "props": []
+      },
+      {
+        "name": "ProviderManagementDrawer",
+        "path": "content-web/components/capability/ProviderManagementDrawer.vue",
+        "lineCount": 551,
+        "props": []
+      },
+      {
+        "name": "CapabilityWorkbench",
+        "path": "content-web/components/CapabilityWorkbench.vue",
+        "lineCount": 361,
+        "props": []
+      },
+      {
+        "name": "ChannelContentSurface",
+        "path": "content-web/components/channel/ChannelContentSurface.vue",
+        "lineCount": 31,
+        "props": []
+      },
+      {
+        "name": "ChannelInspector",
+        "path": "content-web/components/channel/ChannelInspector.vue",
+        "lineCount": 47,
+        "props": []
+      },
+      {
+        "name": "ChannelItemDetail",
+        "path": "content-web/components/channel/ChannelItemDetail.vue",
+        "lineCount": 127,
+        "props": []
+      },
+      {
+        "name": "ReplySourceContext",
+        "path": "content-web/components/channel/ReplySourceContext.vue",
+        "lineCount": 42,
+        "props": []
+      },
+      {
+        "name": "TimelineItemCard",
+        "path": "content-web/components/channel/TimelineItemCard.vue",
+        "lineCount": 47,
+        "props": []
+      },
+      {
+        "name": "XPostEmbed",
+        "path": "content-web/components/channel/XPostEmbed.vue",
+        "lineCount": 56,
+        "props": []
+      },
+      {
+        "name": "ChannelTimelineWorkbench",
+        "path": "content-web/components/ChannelTimelineWorkbench.vue",
+        "lineCount": 251,
+        "props": []
+      },
+      {
+        "name": "ArtifactRevisionEditor",
+        "path": "content-web/components/creation/ArtifactRevisionEditor.vue",
+        "lineCount": 79,
+        "props": []
+      },
+      {
+        "name": "ContentEvidencePanel",
+        "path": "content-web/components/creation/ContentEvidencePanel.vue",
+        "lineCount": 198,
+        "props": []
+      },
+      {
+        "name": "CreationNavigator",
+        "path": "content-web/components/creation/CreationNavigator.vue",
+        "lineCount": 231,
+        "props": []
+      },
+      {
+        "name": "DistributionPanel",
+        "path": "content-web/components/creation/DistributionPanel.vue",
+        "lineCount": 1674,
+        "props": []
+      },
+      {
+        "name": "DraftReviewActions",
+        "path": "content-web/components/creation/DraftReviewActions.vue",
+        "lineCount": 145,
+        "props": []
+      },
+      {
+        "name": "FeedbackPanel",
+        "path": "content-web/components/creation/FeedbackPanel.vue",
+        "lineCount": 203,
+        "props": []
+      },
+      {
+        "name": "MaterialEditor",
+        "path": "content-web/components/creation/MaterialEditor.vue",
+        "lineCount": 727,
+        "props": []
+      },
+      {
+        "name": "MetricTileGrid",
+        "path": "content-web/components/creation/MetricTileGrid.vue",
+        "lineCount": 289,
+        "props": []
+      },
+      {
+        "name": "NodeArtifactPanel",
+        "path": "content-web/components/creation/NodeArtifactPanel.vue",
+        "lineCount": 231,
+        "props": []
+      },
+      {
+        "name": "NodeDocumentPreview",
+        "path": "content-web/components/creation/NodeDocumentPreview.vue",
+        "lineCount": 315,
+        "props": []
+      },
+      {
+        "name": "NodeRevisionRounds",
+        "path": "content-web/components/creation/NodeRevisionRounds.vue",
+        "lineCount": 326,
+        "props": []
+      },
+      {
+        "name": "NodeRouteCandidates",
+        "path": "content-web/components/creation/NodeRouteCandidates.vue",
+        "lineCount": 207,
+        "props": []
+      },
+      {
+        "name": "NodeRunArchive",
+        "path": "content-web/components/creation/NodeRunArchive.vue",
+        "lineCount": 269,
+        "props": []
+      },
+      {
+        "name": "NodeWorkSelector",
+        "path": "content-web/components/creation/NodeWorkSelector.vue",
+        "lineCount": 45,
+        "props": []
+      },
+      {
+        "name": "ObservationImportForm",
+        "path": "content-web/components/creation/ObservationImportForm.vue",
+        "lineCount": 36,
+        "props": []
+      },
+      {
+        "name": "ProjectNodeCapabilityBadge",
+        "path": "content-web/components/creation/ProjectNodeCapabilityBadge.vue",
+        "lineCount": 240,
+        "props": []
+      },
+      {
+        "name": "ProjectNodeInspector",
+        "path": "content-web/components/creation/ProjectNodeInspector.vue",
+        "lineCount": 965,
+        "props": []
+      },
+      {
+        "name": "ProjectNodeOutputSummary",
+        "path": "content-web/components/creation/ProjectNodeOutputSummary.vue",
+        "lineCount": 101,
+        "props": []
+      },
+      {
+        "name": "ProjectNodeProgressRing",
+        "path": "content-web/components/creation/ProjectNodeProgressRing.vue",
+        "lineCount": 91,
+        "props": []
+      },
+      {
+        "name": "ProjectNodeTrack",
+        "path": "content-web/components/creation/ProjectNodeTrack.vue",
+        "lineCount": 528,
+        "props": []
+      },
+      {
+        "name": "ProposalComposer",
+        "path": "content-web/components/creation/ProposalComposer.vue",
+        "lineCount": 81,
+        "props": []
+      },
+      {
+        "name": "PublishedMetricsPanel",
+        "path": "content-web/components/creation/PublishedMetricsPanel.vue",
+        "lineCount": 519,
+        "props": []
+      },
+      {
+        "name": "SeriesExportPanel",
+        "path": "content-web/components/creation/SeriesExportPanel.vue",
+        "lineCount": 50,
+        "props": []
+      },
+      {
+        "name": "SeriesOutcomesPanel",
+        "path": "content-web/components/creation/SeriesOutcomesPanel.vue",
+        "lineCount": 258,
+        "props": []
+      },
+      {
+        "name": "SongStudio",
+        "path": "content-web/components/creation/SongStudio.vue",
+        "lineCount": 1334,
+        "props": []
+      },
+      {
+        "name": "StoryboardPreview",
+        "path": "content-web/components/creation/StoryboardPreview.vue",
+        "lineCount": 207,
+        "props": []
+      },
+      {
+        "name": "VideoReviewPlayer",
+        "path": "content-web/components/creation/VideoReviewPlayer.vue",
+        "lineCount": 175,
+        "props": []
+      },
+      {
+        "name": "WorkflowNodeEditor",
+        "path": "content-web/components/creation/WorkflowNodeEditor.vue",
+        "lineCount": 316,
+        "props": []
+      },
+      {
+        "name": "WorkflowNodeTrack",
+        "path": "content-web/components/creation/WorkflowNodeTrack.vue",
+        "lineCount": 359,
+        "props": []
+      },
+      {
+        "name": "WorkflowSidePanel",
+        "path": "content-web/components/creation/WorkflowSidePanel.vue",
+        "lineCount": 130,
+        "props": []
+      },
+      {
+        "name": "XDraftGenerationForm",
+        "path": "content-web/components/creation/XDraftGenerationForm.vue",
+        "lineCount": 166,
+        "props": []
+      },
+      {
+        "name": "CreationPanel",
+        "path": "content-web/components/CreationPanel.vue",
+        "lineCount": 1516,
+        "props": []
+      },
+      {
+        "name": "CreationWorkbench",
+        "path": "content-web/components/CreationWorkbench.vue",
+        "lineCount": 101,
+        "props": []
+      },
+      {
+        "name": "HelpPanel",
+        "path": "content-web/components/HelpPanel.vue",
+        "lineCount": 268,
+        "props": []
+      },
+      {
+        "name": "ArticleLibraryViewer",
+        "path": "content-web/components/library/article/ArticleLibraryViewer.vue",
+        "lineCount": 508,
+        "props": []
+      },
+      {
+        "name": "BasicShelfViewer",
+        "path": "content-web/components/library/BasicShelfViewer.vue",
+        "lineCount": 333,
+        "props": []
+      },
+      {
+        "name": "LibraryFilterBar",
+        "path": "content-web/components/library/LibraryFilterBar.vue",
+        "lineCount": 184,
+        "props": []
+      },
+      {
+        "name": "LibraryWorkbench",
+        "path": "content-web/components/library/LibraryWorkbench.vue",
+        "lineCount": 210,
+        "props": []
+      },
+      {
+        "name": "MusicLibraryViewer",
+        "path": "content-web/components/library/music/MusicLibraryViewer.vue",
+        "lineCount": 442,
+        "props": []
+      },
+      {
+        "name": "MusicNowBar",
+        "path": "content-web/components/library/music/MusicNowBar.vue",
+        "lineCount": 434,
+        "props": []
+      },
+      {
+        "name": "MusicNowPlaying",
+        "path": "content-web/components/library/music/MusicNowPlaying.vue",
+        "lineCount": 471,
+        "props": []
+      },
+      {
+        "name": "MusicProvenancePanel",
+        "path": "content-web/components/library/music/MusicProvenancePanel.vue",
+        "lineCount": 81,
+        "props": []
+      },
+      {
+        "name": "MusicQueueList",
+        "path": "content-web/components/library/music/MusicQueueList.vue",
+        "lineCount": 212,
+        "props": []
+      },
+      {
+        "name": "MusicReviewBar",
+        "path": "content-web/components/library/music/MusicReviewBar.vue",
+        "lineCount": 99,
+        "props": []
+      },
+      {
+        "name": "NovelLibraryViewer",
+        "path": "content-web/components/library/novel/NovelLibraryViewer.vue",
+        "lineCount": 895,
+        "props": []
+      },
+      {
+        "name": "QuotaAdvisorPanel",
+        "path": "content-web/components/QuotaAdvisorPanel.vue",
+        "lineCount": 183,
+        "props": []
+      },
+      {
+        "name": "ReferenceDocumentView",
+        "path": "content-web/components/ReferenceDocumentView.vue",
+        "lineCount": 283,
+        "props": []
+      },
+      {
+        "name": "ReferenceWorkbench",
+        "path": "content-web/components/ReferenceWorkbench.vue",
+        "lineCount": 121,
+        "props": []
+      },
+      {
+        "name": "CodeBlock",
+        "path": "content-web/components/ui/CodeBlock.vue",
+        "lineCount": 207,
+        "props": []
+      },
+      {
+        "name": "IdentifierValue",
+        "path": "content-web/components/ui/IdentifierValue.vue",
+        "lineCount": 123,
+        "props": []
+      },
+      {
+        "name": "MarkdownPreview",
+        "path": "content-web/components/ui/MarkdownPreview.vue",
+        "lineCount": 335,
+        "props": []
+      },
+      {
+        "name": "OpenWithMenu",
+        "path": "content-web/components/ui/OpenWithMenu.vue",
+        "lineCount": 242,
+        "props": []
+      },
+      {
+        "name": "PinnableWorkbenchShell",
+        "path": "content-web/components/ui/PinnableWorkbenchShell.vue",
+        "lineCount": 159,
+        "props": []
+      },
+      {
+        "name": "ProviderIcon",
+        "path": "content-web/components/ui/ProviderIcon.vue",
+        "lineCount": 68,
+        "props": []
+      },
+      {
+        "name": "QuotaPoolList",
+        "path": "content-web/components/ui/QuotaPoolList.vue",
+        "lineCount": 127,
+        "props": []
+      },
+      {
+        "name": "QuotaStatusStrip",
+        "path": "content-web/components/ui/QuotaStatusStrip.vue",
+        "lineCount": 188,
+        "props": []
+      },
+      {
+        "name": "ResourceTreeNavigator",
+        "path": "content-web/components/ui/ResourceTreeNavigator.vue",
+        "lineCount": 463,
+        "props": []
+      },
+      {
+        "name": "StructuredValueView",
+        "path": "content-web/components/ui/StructuredValueView.vue",
+        "lineCount": 308,
+        "props": []
+      },
+      {
+        "name": "UnifiedDiffView",
+        "path": "content-web/components/ui/UnifiedDiffView.vue",
+        "lineCount": 146,
+        "props": []
+      },
+      {
+        "name": "WorkbenchConfigEditor",
+        "path": "content-web/components/ui/WorkbenchConfigEditor.vue",
+        "lineCount": 226,
+        "props": []
+      },
+      {
+        "name": "WorkbenchDrawer",
+        "path": "content-web/components/ui/WorkbenchDrawer.vue",
+        "lineCount": 110,
+        "props": []
+      },
+      {
+        "name": "WorkbenchField",
+        "path": "content-web/components/ui/WorkbenchField.vue",
+        "lineCount": 38,
+        "props": []
+      },
+      {
+        "name": "WorkbenchIconButton",
+        "path": "content-web/components/ui/WorkbenchIconButton.vue",
+        "lineCount": 194,
+        "props": []
+      },
+      {
+        "name": "WorkbenchJsonEditor",
+        "path": "content-web/components/ui/WorkbenchJsonEditor.vue",
+        "lineCount": 59,
+        "props": []
+      },
+      {
+        "name": "WorkbenchListEditor",
+        "path": "content-web/components/ui/WorkbenchListEditor.vue",
+        "lineCount": 74,
+        "props": []
+      },
+      {
+        "name": "WorkbenchMultiUpload",
+        "path": "content-web/components/ui/WorkbenchMultiUpload.vue",
+        "lineCount": 154,
+        "props": []
+      },
+      {
+        "name": "WorkbenchSelect",
+        "path": "content-web/components/ui/WorkbenchSelect.vue",
+        "lineCount": 126,
+        "props": []
+      },
+      {
+        "name": "WorkbenchSplitPane",
+        "path": "content-web/components/ui/WorkbenchSplitPane.vue",
+        "lineCount": 205,
+        "props": []
+      },
+      {
+        "name": "WorkbenchStatsStrip",
+        "path": "content-web/components/ui/WorkbenchStatsStrip.vue",
+        "lineCount": 34,
+        "props": []
+      },
+      {
+        "name": "WorkbenchTextEditor",
+        "path": "content-web/components/ui/WorkbenchTextEditor.vue",
+        "lineCount": 366,
+        "props": []
+      },
+      {
+        "name": "WorkbenchUpload",
+        "path": "content-web/components/ui/WorkbenchUpload.vue",
+        "lineCount": 363,
+        "props": []
+      }
+    ]
+  }
+}

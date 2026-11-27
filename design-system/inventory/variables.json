@@ -1,0 +1,1879 @@
+{
+  "generatedBy": "design-system/inventory/scan.mjs",
+  "apps": [
+    "bench-web",
+    "content-web"
+  ],
+  "variables": [
+    {
+      "name": "--accent",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#c1613b"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#d97a4e"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#d97a4e"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 216
+      }
+    },
+    {
+      "name": "--accent-bg",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#3a2418"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#3a2418"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#f8eae1"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 70
+      }
+    },
+    {
+      "name": "--accent-ink",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#93472a"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#f0a87c"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#f0a87c"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 96
+      }
+    },
+    {
+      "name": "--bridge-columns",
+      "apps": {
+        "bench-web": {
+          "definitions": [],
+          "inlineSets": [
+            "bench-web/components/resources/BridgePanel.vue"
+          ]
+        }
+      },
+      "usageCount": {
+        "bench-web": 2,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--canvas",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 8
+      }
+    },
+    {
+      "name": "--card",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#242320"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#242320"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#ffffff"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 169
+      }
+    },
+    {
+      "name": "--card-raised",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#2c2a25"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#2c2a25"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#f3f1eb"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 152
+      }
+    },
+    {
+      "name": "--color-accent",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#C1613B"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#D97A4E"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#D97A4E"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 141,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-accent-bg",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#3A2418"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#3A2418"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#F8EAE1"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 44,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-accent-ink",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#93472A"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#F0A87C"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#F0A87C"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 126,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-card",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#242320"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#242320"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#FFFFFF"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 164,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-card-raised",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#2C2A25"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#2C2A25"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#F3F1EB"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 36,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-cool",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#5C7A6B"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#7FA695"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#7FA695"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 18,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-cool-bg",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#1E2C27"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#1E2C27"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#E7EEE9"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 2,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-danger",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#B54A3F"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#E07A6C"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#E07A6C"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 58,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-danger-bg",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#3A2019"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#3A2019"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#F7E4E0"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 4,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-danger-ink",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 4,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-hairline",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "rgba(237, 234, 227, 0.10)"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "rgba(237, 234, 227, 0.10)"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "rgba(33, 32, 28, 0.10)"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 156,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-hairline-strong",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "rgba(237, 234, 227, 0.20)"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "rgba(237, 234, 227, 0.20)"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "rgba(33, 32, 28, 0.20)"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 202,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-idle",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#7D786D"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#7D786D"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#A9A398"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 6,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-idle-bg",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#2C2A25"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#2C2A25"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#EFEDE7"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 12,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-ink",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#21201C"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#EDEAE3"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#EDEAE3"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 164,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-ink-muted",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#716D64"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#AAA59B"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#AAA59B"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 160,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-ink-secondary",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#6B675E"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#B5B0A6"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#B5B0A6"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 274,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-ok",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#5C7A4A"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#8FB47A"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#8FB47A"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 60,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-ok-bg",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#20281B"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#20281B"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#EAEFE2"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 2,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-ok-ink",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 2,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-page",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#1C1B17"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#1C1B17"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#FAF9F6"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 10,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-surface",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 2,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-warn",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#C1813B"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#E0A25C"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#E0A25C"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 78,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-warn-bg",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#332711"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#332711"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#F8EFE1"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 12,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--color-x",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 1,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--cool",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#5c7a6b"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#7a9c8b"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#7a9c8b"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 19
+      }
+    },
+    {
+      "name": "--cool-bg",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#25332c"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#25332c"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#e7eee9"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 9
+      }
+    },
+    {
+      "name": "--danger",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#b54a3f"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#dd7a6c"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#dd7a6c"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 105
+      }
+    },
+    {
+      "name": "--danger-bg",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#3b231f"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#3b231f"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#f7e4e0"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 11
+      }
+    },
+    {
+      "name": "--drawer-width",
+      "apps": {
+        "bench-web": {
+          "definitions": [],
+          "inlineSets": [
+            "bench-web/components/ui/SideDrawer.vue"
+          ]
+        }
+      },
+      "usageCount": {
+        "bench-web": 2,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--f-display",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "Georgia, \"Source Serif 4\", serif"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 7
+      }
+    },
+    {
+      "name": "--f-mono",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "\"SF Mono\", ui-monospace, Menlo, monospace"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 84
+      }
+    },
+    {
+      "name": "--f-sans",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 23
+      }
+    },
+    {
+      "name": "--fleet-columns",
+      "apps": {
+        "bench-web": {
+          "definitions": [],
+          "inlineSets": [
+            "bench-web/components/views/ResourcesView.vue"
+          ]
+        }
+      },
+      "usageCount": {
+        "bench-web": 2,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--font-display",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "Georgia, \"Source Serif 4\", \"Songti SC\", \"Noto Serif CJK SC\", serif"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 42,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--font-mono",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "\"SF Mono\", ui-monospace, Menlo, \"Cascadia Mono\", \"Roboto Mono\", monospace"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 68,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--font-sans",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 343,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--hairline",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "rgba(237, 234, 227, 0.1)"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "rgba(237, 234, 227, 0.1)"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "rgba(33, 32, 28, 0.1)"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 378
+      }
+    },
+    {
+      "name": "--hairline-strong",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "rgba(237, 234, 227, 0.18)"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "rgba(237, 234, 227, 0.18)"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "rgba(33, 32, 28, 0.2)"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 110
+      }
+    },
+    {
+      "name": "--heat-0",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#2A2A27"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#2A2A27"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#ECEAE4"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 10,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--heat-1",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#2F4A26"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#2F4A26"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#CFE0C3"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 8,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--heat-2",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#3F6A30"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#3F6A30"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#A7C78F"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 8,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--heat-3",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#5A8F44"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#5A8F44"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#7AA35E"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 8,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--heat-4",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "#4F7A38"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#86C06A"
+            },
+            {
+              "file": "bench-web/styles.css",
+              "value": "#86C06A"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 8,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--idle",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#8a857a"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#8a857a"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#a9a398"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 4
+      }
+    },
+    {
+      "name": "--idle-bg",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#2c2a25"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#2c2a25"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#efede7"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 3
+      }
+    },
+    {
+      "name": "--ink",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#21201c"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#edeae3"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#edeae3"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 127
+      }
+    },
+    {
+      "name": "--ink-1",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 2
+      }
+    },
+    {
+      "name": "--ink-2",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#6b675e"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#b5b0a6"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#b5b0a6"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 279
+      }
+    },
+    {
+      "name": "--ink-3",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#7d786d"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#7d786d"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#a9a398"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 429
+      }
+    },
+    {
+      "name": "--line",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 18
+      }
+    },
+    {
+      "name": "--meter-color",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/components/providers/QuotaMeter.vue",
+              "value": "var(--color-ok)"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 2,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--meter-tone",
+      "apps": {
+        "content-web": {
+          "definitions": [],
+          "inlineSets": [
+            "content-web/components/ui/QuotaStatusStrip.vue"
+          ]
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 4
+      }
+    },
+    {
+      "name": "--model-human",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#817b70"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#817b70"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#aaa398"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--model-image",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#ad6549"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#d17e5d"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#d17e5d"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--model-llm",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#7a6b5b"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#ab9480"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#ab9480"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--model-local",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#756f64"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#a49d91"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#a49d91"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--model-speech",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#8a6d8f"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#ad8bb2"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#ad8bb2"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--model-video",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#587987"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#7fa1ae"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#7fa1ae"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--mono",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 2
+      }
+    },
+    {
+      "name": "--muted",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 2
+      }
+    },
+    {
+      "name": "--ok",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#5c7a4a"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#8cae72"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#8cae72"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 71
+      }
+    },
+    {
+      "name": "--ok-bg",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#26301f"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#26301f"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#eaefe2"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 9
+      }
+    },
+    {
+      "name": "--page",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#1c1b17"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#1c1b17"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#faf9f6"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 29
+      }
+    },
+    {
+      "name": "--paper",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 4
+      }
+    },
+    {
+      "name": "--paper-2",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 4
+      }
+    },
+    {
+      "name": "--project-columns",
+      "apps": {
+        "bench-web": {
+          "definitions": [],
+          "inlineSets": [
+            "bench-web/components/resources/RuntimeProjectList.vue"
+          ]
+        }
+      },
+      "usageCount": {
+        "bench-web": 2,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--provider-columns",
+      "apps": {
+        "bench-web": {
+          "definitions": [],
+          "inlineSets": [
+            "bench-web/components/providers/ProviderPanel.vue"
+          ]
+        }
+      },
+      "usageCount": {
+        "bench-web": 2,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--reka-select-content-available-height",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 4
+      }
+    },
+    {
+      "name": "--reka-select-trigger-width",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 2
+      }
+    },
+    {
+      "name": "--success",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 2
+      }
+    },
+    {
+      "name": "--surface-1",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 4
+      }
+    },
+    {
+      "name": "--surface-subtle",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 2
+      }
+    },
+    {
+      "name": "--text-body",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "1rem"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 36,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--text-caption",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "0.8125rem"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 314,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--text-label",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "0.875rem"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 76,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--text-micro",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 10,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--text-section",
+      "apps": {
+        "bench-web": {
+          "definitions": [
+            {
+              "file": "bench-web/styles.css",
+              "value": "1.125rem"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 16,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--text-title",
+      "apps": {},
+      "usageCount": {
+        "bench-web": 2,
+        "content-web": 0
+      }
+    },
+    {
+      "name": "--tone",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/components/creation/MetricTileGrid.vue",
+              "value": "var(--accent)"
+            },
+            {
+              "file": "content-web/components/creation/MetricTileGrid.vue",
+              "value": "var(--cool)"
+            },
+            {
+              "file": "content-web/components/creation/MetricTileGrid.vue",
+              "value": "var(--ok)"
+            },
+            {
+              "file": "content-web/components/creation/MetricTileGrid.vue",
+              "value": "var(--warn)"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 10
+      }
+    },
+    {
+      "name": "--tone-bg",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/components/creation/MetricTileGrid.vue",
+              "value": "var(--accent-bg)"
+            },
+            {
+              "file": "content-web/components/creation/MetricTileGrid.vue",
+              "value": "var(--cool-bg)"
+            },
+            {
+              "file": "content-web/components/creation/MetricTileGrid.vue",
+              "value": "var(--ok-bg)"
+            },
+            {
+              "file": "content-web/components/creation/MetricTileGrid.vue",
+              "value": "var(--warn-bg)"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 4
+      }
+    },
+    {
+      "name": "--warn",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#c1813b"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#e0a25e"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#e0a25e"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 69
+      }
+    },
+    {
+      "name": "--warn-bg",
+      "apps": {
+        "content-web": {
+          "definitions": [
+            {
+              "file": "content-web/styles.css",
+              "value": "#3a2c17"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#3a2c17"
+            },
+            {
+              "file": "content-web/styles.css",
+              "value": "#f8efe1"
+            }
+          ],
+          "inlineSets": []
+        }
+      },
+      "usageCount": {
+        "bench-web": 0,
+        "content-web": 15
+      }
+    }
+  ]
+}
