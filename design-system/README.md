@@ -12,6 +12,8 @@ This workstream inventories the current CSS custom properties and Vue component 
 - `tokens/tokens.css` and `tokens/tokens.json` are the unified design-token draft (41 tokens), converged from both apps' actual values.
 - `tokens/rationale.md` records, per token, which app each value came from and why — any single choice can be flipped from that table.
 - `roadmap.md` is the component-extraction roadmap: layering, extraction order, interface conventions, docs organization, and the additive migration path for both apps.
+- `research/` holds reference studies of six Vue component libraries (shadcn-vue, Reka UI, Element Plus, Naive UI, Arco Design Vue, TDesign Vue Next) — taxonomy, API conventions, and theme models, each with argued adopt / do-not-adopt judgments — plus `research/synthesis.md`, the cross-library comparison with the consolidated adoption decisions and open conflicts.
+- `components/` holds the finalized specs for the first shared components, in roadmap extraction order: panel shell, metric surface, navigation, form shell, list & row, and the L1 primitives (actions and display).
 
 ## Regenerate
 
