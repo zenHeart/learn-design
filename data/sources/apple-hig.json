@@ -1,0 +1,994 @@
+{
+  "schema_version": 1,
+  "id": "apple-hig-cn",
+  "title": "Apple 人机界面指南（中文版）",
+  "publisher": "Apple",
+  "level": "L0",
+  "language": "zh-CN",
+  "canonical_url": "https://developer.apple.com/cn/design/human-interface-guidelines",
+  "english_url": "https://developer.apple.com/design/human-interface-guidelines",
+  "whats_new_url": "https://developer.apple.com/cn/design/whats-new/",
+  "retrieved_at": "2026-12-21",
+  "usage_policy": "只登记目录、链接与本站提炼的判断层知识点；不拷贝官方正文，规范细节一律回链官方 canonical URL。SF Symbols 等资产受 Apple 许可约束，不得提取用于 Web/Android。",
+  "update_policy": "每月查一次 What's New；出现新设计语言、原则集或平台页时更新 version_markers 与知识点页，并刷新 retrieved_at。",
+  "version_markers": [
+    {
+      "date": "2025-06-09",
+      "event": "Liquid Glass 引入 HIG（材质/颜色/布局/App 图标/工具栏/按钮/搜索/边栏/窗口/多任务）；SF Symbols 7 beta（6,900+ 符号）；Icon Composer；生成式 AI 新页"
+    },
+    {
+      "date": "2025-12-16",
+      "event": "颜色/按钮/工具栏/标签页栏 Liquid Glass 更新；字体排印增加强调字重"
+    },
+    {
+      "date": "2026-06-08",
+      "event": "设计原则重新引入：目标感、能动性、责任感、熟悉感、灵活、简洁、匠心、愉悦感；SF Symbols 8 beta"
+    },
+    {
+      "date": "2026-09-09",
+      "event": "针对 iPhone Duo 设计新页，布局页随折叠设备更新"
+    },
+    {
+      "date": "2026-10-28",
+      "event": "macOS 触控输入指导加入针对 macOS 设计、手势、指针设备"
+    }
+  ],
+  "coverage": {
+    "catalogue_items": 172,
+    "top_groups": 6,
+    "leaf_pages": 158,
+    "catalogue_method": "2026-12-21 展开中文版侧边栏逐组计数并读取 href 对账：6 组 + 9 + 18 + 25 + (8 子组 + 64) + 13 + 29 = 172，与导航器自报数量一致",
+    "deep_read_slugs": [
+      "design-principles",
+      "foundations",
+      "accessibility",
+      "color",
+      "dark-mode",
+      "layout",
+      "typography",
+      "materials",
+      "motion",
+      "icons",
+      "sf-symbols",
+      "patterns",
+      "feedback",
+      "modality",
+      "components",
+      "navigation-and-search",
+      "tab-bars",
+      "privacy",
+      "inclusion",
+      "right-to-left",
+      "inputs",
+      "gestures",
+      "getting-started",
+      "technologies",
+      "content",
+      "layout-and-organization",
+      "menus-and-actions",
+      "presentation",
+      "selection-and-input",
+      "status",
+      "system-experiences"
+    ],
+    "partial_read_slugs": [
+      "pointing-devices",
+      "keyboards",
+      "game-controls"
+    ],
+    "catalogue_only_note": "其余叶子页仅确认目录存在与 URL，未逐页深读；系统色 RGB、字号表、设备尺寸表等规格表未转录，引用时回官方页核对，不得凭记忆补数",
+    "whats_new_read": true,
+    "whats_new_note": "What's New 页已打开核实，version_markers 的日期均出自该页（2026-12-21 取用）"
+  },
+  "hard_numbers": [
+    {
+      "claim": "iOS/iPadOS/watchOS 触控目标 44×44pt 量级（各平台默认/最小值见官方表）",
+      "source_slug": "accessibility"
+    },
+    {
+      "claim": "小字对比度 ≥4.5:1，大字（≥18pt 或 14pt 粗体）≥3:1；增强档 7:1 / 4.5:1",
+      "source_slug": "accessibility"
+    },
+    {
+      "claim": "Dynamic Type 须支持到无障碍字号，布局须承受约 200% 文本缩放（部分平台/场景为 140%）",
+      "source_slug": "accessibility"
+    }
+  ],
+  "knowledge_page": "docs/languages/apple-hig.md",
+  "groups": [
+    {
+      "title": "入门指南",
+      "slug": "getting-started",
+      "children": [
+        {
+          "title": "设计原则",
+          "slug": "design-principles",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/design-principles"
+        },
+        {
+          "title": "针对 iOS 设计",
+          "slug": "designing-for-ios",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/designing-for-ios"
+        },
+        {
+          "title": "针对 iPadOS 设计",
+          "slug": "designing-for-ipados",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/designing-for-ipados"
+        },
+        {
+          "title": "针对 macOS 设计",
+          "slug": "designing-for-macos",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/designing-for-macos"
+        },
+        {
+          "title": "针对 tvOS 设计",
+          "slug": "designing-for-tvos",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/designing-for-tvos"
+        },
+        {
+          "title": "针对 visionOS 设计",
+          "slug": "designing-for-visionos",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/designing-for-visionos"
+        },
+        {
+          "title": "针对 watchOS 设计",
+          "slug": "designing-for-watchos",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/designing-for-watchos"
+        },
+        {
+          "title": "针对游戏设计",
+          "slug": "designing-for-games",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/designing-for-games"
+        },
+        {
+          "title": "针对 iPhone Duo 设计",
+          "slug": "designing-for-iphone-duo",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/designing-for-iphone-duo"
+        }
+      ],
+      "url": "https://developer.apple.com/cn/design/human-interface-guidelines/getting-started",
+      "leaf_count": 9
+    },
+    {
+      "title": "基础",
+      "slug": "foundations",
+      "children": [
+        {
+          "title": "无障碍",
+          "slug": "accessibility",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/accessibility"
+        },
+        {
+          "title": "App 图标",
+          "slug": "app-icons",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/app-icons"
+        },
+        {
+          "title": "品牌推广",
+          "slug": "branding",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/branding"
+        },
+        {
+          "title": "颜色",
+          "slug": "color",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/color"
+        },
+        {
+          "title": "深色模式",
+          "slug": "dark-mode",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/dark-mode"
+        },
+        {
+          "title": "图标",
+          "slug": "icons",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/icons"
+        },
+        {
+          "title": "图像",
+          "slug": "images",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/images"
+        },
+        {
+          "title": "沉浸式体验",
+          "slug": "immersive-experiences",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/immersive-experiences"
+        },
+        {
+          "title": "包容性",
+          "slug": "inclusion",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/inclusion"
+        },
+        {
+          "title": "布局",
+          "slug": "layout",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/layout"
+        },
+        {
+          "title": "材质",
+          "slug": "materials",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/materials"
+        },
+        {
+          "title": "动态效果",
+          "slug": "motion",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/motion"
+        },
+        {
+          "title": "隐私",
+          "slug": "privacy",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/privacy"
+        },
+        {
+          "title": "从右到左",
+          "slug": "right-to-left",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/right-to-left"
+        },
+        {
+          "title": "SF 符号",
+          "slug": "sf-symbols",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/sf-symbols"
+        },
+        {
+          "title": "空间布局",
+          "slug": "spatial-layout",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/spatial-layout"
+        },
+        {
+          "title": "字体排印",
+          "slug": "typography",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/typography"
+        },
+        {
+          "title": "编写",
+          "slug": "writing",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/writing"
+        }
+      ],
+      "url": "https://developer.apple.com/cn/design/human-interface-guidelines/foundations",
+      "leaf_count": 18
+    },
+    {
+      "title": "模式",
+      "slug": "patterns",
+      "children": [
+        {
+          "title": "数据图表化",
+          "slug": "charting-data",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/charting-data"
+        },
+        {
+          "title": "协作和共享",
+          "slug": "collaboration-and-sharing",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/collaboration-and-sharing"
+        },
+        {
+          "title": "拖放",
+          "slug": "drag-and-drop",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/drag-and-drop"
+        },
+        {
+          "title": "数据输入",
+          "slug": "entering-data",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/entering-data"
+        },
+        {
+          "title": "反馈",
+          "slug": "feedback",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/feedback"
+        },
+        {
+          "title": "文件管理",
+          "slug": "file-management",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/file-management"
+        },
+        {
+          "title": "进入全屏",
+          "slug": "going-full-screen",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/going-full-screen"
+        },
+        {
+          "title": "启动",
+          "slug": "launching",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/launching"
+        },
+        {
+          "title": "加载",
+          "slug": "loading",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/loading"
+        },
+        {
+          "title": "直播观看 App",
+          "slug": "live-viewing-apps",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/live-viewing-apps"
+        },
+        {
+          "title": "管理账户",
+          "slug": "managing-accounts",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/managing-accounts"
+        },
+        {
+          "title": "管理通知",
+          "slug": "managing-notifications",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/managing-notifications"
+        },
+        {
+          "title": "模态化",
+          "slug": "modality",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/modality"
+        },
+        {
+          "title": "多任务处理",
+          "slug": "multitasking",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/multitasking"
+        },
+        {
+          "title": "提供帮助",
+          "slug": "offering-help",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/offering-help"
+        },
+        {
+          "title": "用户引导",
+          "slug": "onboarding",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/onboarding"
+        },
+        {
+          "title": "播放音频",
+          "slug": "playing-audio",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/playing-audio"
+        },
+        {
+          "title": "提供触感反馈",
+          "slug": "playing-haptics",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/playing-haptics"
+        },
+        {
+          "title": "播放视频",
+          "slug": "playing-video",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/playing-video"
+        },
+        {
+          "title": "打印",
+          "slug": "printing",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/printing"
+        },
+        {
+          "title": "评分和评论",
+          "slug": "ratings-and-reviews",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/ratings-and-reviews"
+        },
+        {
+          "title": "搜索",
+          "slug": "searching",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/searching"
+        },
+        {
+          "title": "设置",
+          "slug": "settings",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/settings"
+        },
+        {
+          "title": "撤销和重做",
+          "slug": "undo-and-redo",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/undo-and-redo"
+        },
+        {
+          "title": "工作空间",
+          "slug": "workspaces",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/workspaces"
+        }
+      ],
+      "url": "https://developer.apple.com/cn/design/human-interface-guidelines/patterns",
+      "leaf_count": 25
+    },
+    {
+      "title": "组件",
+      "slug": "components",
+      "subgroups": [
+        {
+          "title": "内容",
+          "slug": "content",
+          "children": [
+            {
+              "title": "图表",
+              "slug": "charts",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/charts"
+            },
+            {
+              "title": "图像视图",
+              "slug": "image-views",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/image-views"
+            },
+            {
+              "title": "文本视图",
+              "slug": "text-views",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/text-views"
+            },
+            {
+              "title": "网页视图",
+              "slug": "web-views",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/web-views"
+            }
+          ],
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/content"
+        },
+        {
+          "title": "布局和组织",
+          "slug": "layout-and-organization",
+          "children": [
+            {
+              "title": "方框",
+              "slug": "boxes",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/boxes"
+            },
+            {
+              "title": "集合",
+              "slug": "collections",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/collections"
+            },
+            {
+              "title": "分栏视图",
+              "slug": "column-views",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/column-views"
+            },
+            {
+              "title": "披露控制",
+              "slug": "disclosure-controls",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/disclosure-controls"
+            },
+            {
+              "title": "标签",
+              "slug": "labels",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/labels"
+            },
+            {
+              "title": "列表和表格",
+              "slug": "lists-and-tables",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/lists-and-tables"
+            },
+            {
+              "title": "联锁",
+              "slug": "lockups",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/lockups"
+            },
+            {
+              "title": "大纲视图",
+              "slug": "outline-views",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/outline-views"
+            },
+            {
+              "title": "拆分视图",
+              "slug": "split-views",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/split-views"
+            },
+            {
+              "title": "标签页视图",
+              "slug": "tab-views",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/tab-views"
+            }
+          ],
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/layout-and-organization"
+        },
+        {
+          "title": "菜单和操作",
+          "slug": "menus-and-actions",
+          "children": [
+            {
+              "title": "活动视图",
+              "slug": "activity-views",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/activity-views"
+            },
+            {
+              "title": "按钮",
+              "slug": "buttons",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/buttons"
+            },
+            {
+              "title": "上下文菜单",
+              "slug": "context-menus",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/context-menus"
+            },
+            {
+              "title": "程序坞菜单",
+              "slug": "dock-menus",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/dock-menus"
+            },
+            {
+              "title": "编辑菜单",
+              "slug": "edit-menus",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/edit-menus"
+            },
+            {
+              "title": "主屏幕快速操作",
+              "slug": "home-screen-quick-actions",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/home-screen-quick-actions"
+            },
+            {
+              "title": "菜单",
+              "slug": "menus",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/menus"
+            },
+            {
+              "title": "挂饰",
+              "slug": "ornaments",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/ornaments"
+            },
+            {
+              "title": "弹出式按钮",
+              "slug": "pop-up-buttons",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/pop-up-buttons"
+            },
+            {
+              "title": "下拉式按钮",
+              "slug": "pull-down-buttons",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/pull-down-buttons"
+            },
+            {
+              "title": "菜单栏",
+              "slug": "the-menu-bar",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/the-menu-bar"
+            },
+            {
+              "title": "工具栏",
+              "slug": "toolbars",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/toolbars"
+            }
+          ],
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/menus-and-actions"
+        },
+        {
+          "title": "导览和搜索",
+          "slug": "navigation-and-search",
+          "children": [
+            {
+              "title": "路径控制",
+              "slug": "path-controls",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/path-controls"
+            },
+            {
+              "title": "搜索栏",
+              "slug": "search-fields",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/search-fields"
+            },
+            {
+              "title": "边栏",
+              "slug": "sidebars",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/sidebars"
+            },
+            {
+              "title": "标签页栏",
+              "slug": "tab-bars",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/tab-bars"
+            },
+            {
+              "title": "令牌栏",
+              "slug": "token-fields",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/token-fields"
+            }
+          ],
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/navigation-and-search"
+        },
+        {
+          "title": "呈现方式",
+          "slug": "presentation",
+          "children": [
+            {
+              "title": "操作表单",
+              "slug": "action-sheets",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/action-sheets"
+            },
+            {
+              "title": "提醒",
+              "slug": "alerts",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/alerts"
+            },
+            {
+              "title": "页面控制",
+              "slug": "page-controls",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/page-controls"
+            },
+            {
+              "title": "面板",
+              "slug": "panels",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/panels"
+            },
+            {
+              "title": "弹出窗口",
+              "slug": "popovers",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/popovers"
+            },
+            {
+              "title": "滚动视图",
+              "slug": "scroll-views",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/scroll-views"
+            },
+            {
+              "title": "表单",
+              "slug": "sheets",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/sheets"
+            },
+            {
+              "title": "窗口",
+              "slug": "windows",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/windows"
+            }
+          ],
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/presentation"
+        },
+        {
+          "title": "选择和输入",
+          "slug": "selection-and-input",
+          "children": [
+            {
+              "title": "颜色池",
+              "slug": "color-wells",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/color-wells"
+            },
+            {
+              "title": "组合框",
+              "slug": "combo-boxes",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/combo-boxes"
+            },
+            {
+              "title": "数字输入视图",
+              "slug": "digit-entry-views",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/digit-entry-views"
+            },
+            {
+              "title": "图像池",
+              "slug": "image-wells",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/image-wells"
+            },
+            {
+              "title": "选择器",
+              "slug": "pickers",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/pickers"
+            },
+            {
+              "title": "分段控制",
+              "slug": "segmented-controls",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/segmented-controls"
+            },
+            {
+              "title": "滑块",
+              "slug": "sliders",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/sliders"
+            },
+            {
+              "title": "步进器",
+              "slug": "steppers",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/steppers"
+            },
+            {
+              "title": "文本栏",
+              "slug": "text-fields",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/text-fields"
+            },
+            {
+              "title": "切换",
+              "slug": "toggles",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/toggles"
+            },
+            {
+              "title": "虚拟键盘",
+              "slug": "virtual-keyboards",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/virtual-keyboards"
+            }
+          ],
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/selection-and-input"
+        },
+        {
+          "title": "状态",
+          "slug": "status",
+          "children": [
+            {
+              "title": "健身圆环",
+              "slug": "activity-rings",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/activity-rings"
+            },
+            {
+              "title": "仪表",
+              "slug": "gauges",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/gauges"
+            },
+            {
+              "title": "进度指示符",
+              "slug": "progress-indicators",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/progress-indicators"
+            },
+            {
+              "title": "评分指示符",
+              "slug": "rating-indicators",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/rating-indicators"
+            }
+          ],
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/status"
+        },
+        {
+          "title": "系统体验",
+          "slug": "system-experiences",
+          "children": [
+            {
+              "title": "App 快捷指令",
+              "slug": "app-shortcuts",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/app-shortcuts"
+            },
+            {
+              "title": "复杂功能",
+              "slug": "complications",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/complications"
+            },
+            {
+              "title": "控制",
+              "slug": "controls",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/controls"
+            },
+            {
+              "title": "实时活动",
+              "slug": "live-activities",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/live-activities"
+            },
+            {
+              "title": "通知",
+              "slug": "notifications",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/notifications"
+            },
+            {
+              "title": "摘要卡片",
+              "slug": "snippets",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/snippets"
+            },
+            {
+              "title": "状态栏",
+              "slug": "status-bars",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/status-bars"
+            },
+            {
+              "title": "推荐项目",
+              "slug": "top-shelf",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/top-shelf"
+            },
+            {
+              "title": "表盘",
+              "slug": "watch-faces",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/watch-faces"
+            },
+            {
+              "title": "小组件",
+              "slug": "widgets",
+              "url": "https://developer.apple.com/cn/design/human-interface-guidelines/widgets"
+            }
+          ],
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/system-experiences"
+        }
+      ],
+      "url": "https://developer.apple.com/cn/design/human-interface-guidelines/components",
+      "leaf_count": 64
+    },
+    {
+      "title": "输入",
+      "slug": "inputs",
+      "children": [
+        {
+          "title": "操作按钮",
+          "slug": "action-button",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/action-button"
+        },
+        {
+          "title": "Apple Pencil 和随手写",
+          "slug": "apple-pencil-and-scribble",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/apple-pencil-and-scribble"
+        },
+        {
+          "title": "相机控制",
+          "slug": "camera-control",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/camera-control"
+        },
+        {
+          "title": "数码表冠",
+          "slug": "digital-crown",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/digital-crown"
+        },
+        {
+          "title": "眼睛",
+          "slug": "eyes",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/eyes"
+        },
+        {
+          "title": "聚焦和选择",
+          "slug": "focus-and-selection",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/focus-and-selection"
+        },
+        {
+          "title": "游戏控制",
+          "slug": "game-controls",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/game-controls"
+        },
+        {
+          "title": "手势",
+          "slug": "gestures",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/gestures"
+        },
+        {
+          "title": "陀螺仪和加速计",
+          "slug": "gyroscopes-and-accelerometers",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/gyroscopes-and-accelerometers"
+        },
+        {
+          "title": "键盘",
+          "slug": "keyboards",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/keyboards"
+        },
+        {
+          "title": "附近交互",
+          "slug": "nearby-interactions",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/nearby-interactions"
+        },
+        {
+          "title": "指针设备",
+          "slug": "pointing-devices",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/pointing-devices"
+        },
+        {
+          "title": "遥控器",
+          "slug": "remotes",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/remotes"
+        }
+      ],
+      "url": "https://developer.apple.com/cn/design/human-interface-guidelines/inputs",
+      "leaf_count": 13
+    },
+    {
+      "title": "技术",
+      "slug": "technologies",
+      "children": [
+        {
+          "title": "隔空播放",
+          "slug": "airplay",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/airplay"
+        },
+        {
+          "title": "全天候显示",
+          "slug": "always-on",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/always-on"
+        },
+        {
+          "title": "轻 App",
+          "slug": "app-clips",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/app-clips"
+        },
+        {
+          "title": "Apple App 内购买项目",
+          "slug": "in-app-purchase",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/in-app-purchase"
+        },
+        {
+          "title": "Apple Pay",
+          "slug": "apple-pay",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/apple-pay"
+        },
+        {
+          "title": "增强现实",
+          "slug": "augmented-reality",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/augmented-reality"
+        },
+        {
+          "title": "CareKit",
+          "slug": "carekit",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/carekit"
+        },
+        {
+          "title": "CarPlay 车载",
+          "slug": "carplay",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/carplay"
+        },
+        {
+          "title": "游戏中心",
+          "slug": "game-center",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/game-center"
+        },
+        {
+          "title": "生成式 AI",
+          "slug": "generative-ai",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/generative-ai"
+        },
+        {
+          "title": "HealthKit",
+          "slug": "healthkit",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/healthkit"
+        },
+        {
+          "title": "家居",
+          "slug": "homekit",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/homekit"
+        },
+        {
+          "title": "iCloud",
+          "slug": "icloud",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/icloud"
+        },
+        {
+          "title": "证件校验器",
+          "slug": "id-verifier",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/id-verifier"
+        },
+        {
+          "title": "iMessage App 和贴纸",
+          "slug": "imessage-apps-and-stickers",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/imessage-apps-and-stickers"
+        },
+        {
+          "title": "实况照片",
+          "slug": "live-photos",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/live-photos"
+        },
+        {
+          "title": "Mac Catalyst",
+          "slug": "mac-catalyst",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/mac-catalyst"
+        },
+        {
+          "title": "机器学习",
+          "slug": "machine-learning",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/machine-learning"
+        },
+        {
+          "title": "地图",
+          "slug": "maps",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/maps"
+        },
+        {
+          "title": "NFC",
+          "slug": "nfc",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/nfc"
+        },
+        {
+          "title": "照片编辑",
+          "slug": "photo-editing",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/photo-editing"
+        },
+        {
+          "title": "ResearchKit",
+          "slug": "researchkit",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/researchkit"
+        },
+        {
+          "title": "同播共享",
+          "slug": "shareplay",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/shareplay"
+        },
+        {
+          "title": "ShazamKit",
+          "slug": "shazamkit",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/shazamkit"
+        },
+        {
+          "title": "通过 Apple 登录",
+          "slug": "sign-in-with-apple",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/sign-in-with-apple"
+        },
+        {
+          "title": "Siri",
+          "slug": "siri",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/siri"
+        },
+        {
+          "title": "iPhone 轻触支付",
+          "slug": "tap-to-pay-on-iphone",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/tap-to-pay-on-iphone"
+        },
+        {
+          "title": "旁白",
+          "slug": "voiceover",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/voiceover"
+        },
+        {
+          "title": "钱包",
+          "slug": "wallet",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/wallet"
+        }
+      ],
+      "url": "https://developer.apple.com/cn/design/human-interface-guidelines/technologies",
+      "leaf_count": 29
+    }
+  ]
+}
