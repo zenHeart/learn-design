@@ -25,6 +25,7 @@
 - **视觉组织法则**：[docs/principles/gestalt.md](docs/principles/gestalt.md)（格式塔 5 大经典原则 + 5 大现代扩展原则）。
 - **工程设计及格线**：[docs/foundations/quickstart.md](docs/foundations/quickstart.md)（8pt 间距系统、三级灰阶、CRAP 原则极简代码实战）。
 - **屏幕度量衡**：[docs/foundations/concept-unit.md](docs/foundations/concept-unit.md)（px/rem/dp/epx 跨平台对账）。
+- **Apple HIG 数据源**：[docs/languages/apple-hig.md](docs/languages/apple-hig.md)（中文版 172 项目录登记、八条设计原则、Liquid Glass 分层、硬数字与检查清单；机器登记 `data/sources/apple-hig.json`，规范细节回链官方）。
 - **资源生态与符号雷达**：[docs/resources/hubs-tools.md](docs/resources/hubs-tools.md)（状态雷达）、[docs/resources/hubs-learning.md](docs/resources/hubs-learning.md)（大厂团队博客与周刊矩阵）、[docs/resources/hubs-designers.md](docs/resources/hubs-designers.md)（大师思想图谱）。
 
 ## 如何贡献内容

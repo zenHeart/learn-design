@@ -266,6 +266,13 @@
       "locator": "Autodocs — component documentation from JSDoc/TSDoc",
       "accessed_at": "2026-09-20",
       "scope": "Storybook 8.x Autodocs 自动文档生成与 controls 交互"
+    },
+    {
+      "id": "S25",
+      "url": "https://developer.apple.com/cn/design/human-interface-guidelines",
+      "locator": "172 项目录（入门/基础/模式/组件/输入/技术）；设计原则、材质 Liquid Glass、无障碍硬数字",
+      "accessed_at": "2026-12-21",
+      "scope": "Apple HIG 中文版 L0 数据源登记（data/sources/apple-hig.json）与知识点提炼（docs/languages/apple-hig.md）"
     }
   ],
   "cases": [
@@ -448,7 +455,7 @@
       "transfer": "为视频内容增加 closed captions 与 transcript 并通过 WCAG 1.2.x 审计",
       "delayed_check": "另选一天用真实屏幕阅读器（NVDA）走一遍表单并记录提示依赖",
       "capability_refs": ["accessibility-wcag"],
-      "source_refs": ["S1", "S8"],
+      "source_refs": ["S1", "S8", "S25"],
       "provenance": "designed",
       "verification": "manual"
     },

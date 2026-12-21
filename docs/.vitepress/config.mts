@@ -61,7 +61,8 @@ export default defineConfig({
           { text: '场景 C：专业设计审视框架 (Critique)', link: '/workflows/professional-critique' },
           { text: '场景 D：产品类型设计约束矩阵', link: '/patterns/product-patterns' },
           { text: '场景 E：学习 Agent 与知识库 Agent 合同', link: '/patterns/learning-agent-harness' },
-          { text: '场景 F：主流设计语言索引与借鉴', link: '/languages/design-languages' }
+          { text: '场景 F：主流设计语言索引与借鉴', link: '/languages/design-languages' },
+          { text: '场景 G：Apple HIG 数据源与知识点', link: '/languages/apple-hig' }
         ]
       },
       {

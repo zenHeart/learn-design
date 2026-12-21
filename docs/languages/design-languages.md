@@ -6,14 +6,14 @@ description: Material 3 / Apple HIG / Fluent 2 / Ant Design v6 / Netflix（证�
 # 主流设计语言索引
 
 > 目标：回答"做一个产品时该参照哪套体系、去哪里查、每套最值得偷师什么"。不做规范拷贝——规范以官方站为准，这里沉淀判断依据。
-> 取用日期 2026-09-02，全部信源当日验证。
+> 取用日期 2026-09-02，全部信源当日验证；Apple HIG 条目于 2026-12-21 更新，依据见 [apple-hig.md](./apple-hig.md) 信源合集。
 
 ## 总表
 
 | 设计语言 | 官方站点 | 核心理念关键词 | 版本/状态 | 工具生态 |
 |---|---|---|---|---|
 | Material | <https://m3.material.io> | 动态主题、情感化表达、开源、跨平台 | Material 3 为现行版本；Expressive 已随 Android 16 落地 | Figma 库、Material Symbols、主题编辑器 |
-| Apple HIG | <https://developer.apple.com/design> | 平台一致性优先、决策理由化、无障碍默认内建 | HIG 长青；Liquid Glass 新设计语言（2025） | Design Resources 官方模板、SF Symbols 7000+、Icon Composer |
+| Apple HIG | <https://developer.apple.com/design> | 平台一致性优先、决策理由化、无障碍默认内建 | HIG 长青；Liquid Glass 新设计语言（2025） | Design Resources 官方模板、SF Symbols 6,900+（SF Symbols 7，2025）、Icon Composer |
 | Fluent | <https://fluent2.microsoft.design> | 跨平台一处设计多端复用、无障碍工具化 | Fluent 2 为现行体系，Teams/Outlook 已落地 | Figma UI kits、Fluent UI 四端组件、A11y Figma 插件 |
 | Ant Design | <https://ant.design> | 确定性、意义感、生长性、自然；AI friendly | v6 | Kitchen、Theme Editor、CSS-in-JS 动态主题、Pro/X/Mobile 子生态 |
 | Netflix | 无公开设计系统 | 灵活性 > 标准化、A/B 实验驱动 | 唯一官方对外渠道为 Medium 出版物（疑似停更） | 无 |
@@ -33,8 +33,9 @@ description: Material 3 / Apple HIG / Fluent 2 / Ant Design v6 / Netflix（证�
 
 ### Apple HIG
 
-- 入口 developer.apple.com/design（Overview / What's New / Get Started / Guidelines / Resources）；HIG 正文按平台无关的 Foundations / Patterns / Components / Resources 组织。
-- 2025 年随系统更新推出 Liquid Glass 新设计语言；图标配套工具 Icon Composer。
+- 入口 developer.apple.com/design（Overview / What's New / Get Started / Guidelines / Resources）；HIG 正文按入门指南 / 基础 / 模式 / 组件 / 输入 / 技术六组组织，中文版共 172 项（2026-12-21 侧边栏逐组对账）。
+- 2025 年随系统更新推出 Liquid Glass 新设计语言；图标配套工具 Icon Composer。2026-06-08 设计原则重新引入（目标感、能动性、责任感、熟悉感、灵活、简洁、匠心、愉悦感）。
+- 已作为 L0 数据源全量登记进本站：[Apple HIG 数据源与知识点深度提炼](./apple-hig.md) + 机器登记 `data/sources/apple-hig.json`。
 - **借鉴点：guidance 以"决策理由"而非"参数表"写成**，因此 HIG 十几年不过时——写设计文档时的范文。
 
 ### Fluent 2（Microsoft）
@@ -86,7 +87,7 @@ description: Material 3 / Apple HIG / Fluent 2 / Ant Design v6 / Netflix（证�
 
 ## 缺口
 
-- m3.material.io 与 Apple HIG 为 JS 渲染，板块结构由 meta 与转引支撑，未逐页 L0 核验。
+- m3.material.io 为 JS 渲染，板块结构由 meta 与转引支撑，未逐页 L0 核验。Apple HIG 已于 2026-12-21 完成目录全量对账与核心页深读，见 [apple-hig.md](./apple-hig.md) 证据边界。
 - Fluent 3 / microsoft.design 全站导航未查证。
 - Netflix Medium 出版物"彻底停更"仍为推断；补充佐证：Netflix Tech Blog 2026 年发布 GenPage（生成式 Homepage 端到端构建），进一步印证其"生成/实验驱动而非规范约束"的路线（netflixtechblog.com）。
 

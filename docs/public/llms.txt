@@ -32,6 +32,7 @@
 ### 流程、语言与模式（Process, Languages & Patterns）
 - [设计工作流与流程体系](https://design.zenheart.site/process/design-process)：双钻 / Design Sprint / IBM EDT / Lean UX 对照 + 跨体系 7 共性
 - [主流设计语言索引与借鉴点](https://design.zenheart.site/languages/design-languages)：Material 3 Expressive / Apple HIG / Fluent 2 / Ant Design v6 等官方索引与深度借鉴点
+- [Apple HIG 数据源与知识点深度提炼](https://design.zenheart.site/languages/apple-hig)：HIG 中文版 172 项目录登记、2026 八条设计原则、Liquid Glass 材质分层、五层知识点与硬数字（取用 2026-12-21，机器登记 https://github.com/zenHeart/learn-design/blob/master/data/sources/apple-hig.json）
 - [产品类型设计约束矩阵](https://design.zenheart.site/patterns/product-patterns)：SaaS 仪表盘、AI Agent（微软 HAX + Google PAIR）、电商与移动端约束矩阵
 
 ### 资源生态与符号雷达（Hubs & Tools）

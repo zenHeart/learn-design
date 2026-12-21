@@ -20,6 +20,7 @@
 ```
 ├─ README.md                                  ← 本文件：站点宪法、放置规则、执行 goal
 ├─ AGENTS.md                                  ← Agent 消费与贡献指南（机器可读入口）
+├─ data/sources/                              ← 数据源登记层（机器可读 JSON：目录/覆盖状态/版本标记）
 └─ docs/
    ├─ overview/                               【全景先行：现代研发体系与 SOP 演进】
    │  └─ design-landscape.md                  全景大图：UI/UX 处于什么环节、20年 SOP 演进与聚焦边界
@@ -45,7 +46,8 @@
    ├─ process/                                【方法流程】
    │  └─ design-process.md                    双钻模型 / Sprint / IBM EDT / Lean UX / 跨体系 7 共性
    ├─ languages/                              【参照体系：设计系统】
-   │  └─ design-languages.md                  Material 3 / Apple HIG / Fluent 2 / Ant Design v6 等索引与借鉴
+   │  ├─ design-languages.md                  Material 3 / Apple HIG / Fluent 2 / Ant Design v6 等索引与借鉴
+   │  └─ apple-hig.md                         Apple HIG 数据源登记与知识点深度提炼（172 项目录）
    ├─ patterns/                               【场景落地：产品模式】
    │  └─ product-patterns.md                  七类产品约束矩阵（SaaS 仪表盘、AI Agent、落地页等）
    ├─ resources/                              【持续追踪：资源生态 Hubs（图形雷达化）】
@@ -107,6 +109,7 @@
 7. ✅ **格式塔知觉组织原则专篇**：`principles/gestalt.md` 沉淀 5 经典 + 5 现代扩展法则。
 8. ✅ **已证伪设计教条深度考据专篇**：`principles/falsified-dogmas.md` 沉淀三次点击、首屏折叠与 7±2 迷思的铁证。
 9. ✅ **AI 对话 / Agent 交互模式深化**：`patterns/product-patterns.md` 深度整合微软 HAX 18 条与 Google PAIR 23 模式。
+10. ✅ **Apple HIG 数据源入库**（2026-12-21）：`data/sources/apple-hig.json` 全量登记中文版 172 项目录与覆盖状态，`docs/languages/apple-hig.md` 提炼八条设计原则、Liquid Glass 分层与五层知识点。
 
 ---
 
