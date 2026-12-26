@@ -105,6 +105,7 @@
 3. ✅ **资源生态交互雷达化升级**：完成 `ResourceGrid`、`DesignerWall`、`ToolWall` 组件，赋能四大 Hub 页面。
 4. ✅ **三大实战场景 Playbook 实体化**：`workflows/design-review.md`、`style-refactor.md`、`professional-critique.md`。
 5. ✅ **信息架构（IA）核心体系入库**：北极熊书、Dan Brown 八原则、Abby Covert 模型、Diátaxis。
+11. ✅ **站点信息架构治理与部署前门禁**（2026-12-26）：`docs/foundations/site-ia-governance.md` 沉淀跨项目通用的空间隔离、顶栏高亮、侧栏层级与先差异报告再改代码的流程。
 6. ✅ **工程师设计及格线实战入库**：`foundations/quickstart.md` 提供 15 分钟建立界面视觉秩序指南。
 7. ✅ **格式塔知觉组织原则专篇**：`principles/gestalt.md` 沉淀 5 经典 + 5 现代扩展法则。
 8. ✅ **已证伪设计教条深度考据专篇**：`principles/falsified-dogmas.md` 沉淀三次点击、首屏折叠与 7±2 迷思的铁证。

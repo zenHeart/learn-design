@@ -17,6 +17,7 @@
 ### 基础认知与及格线（Foundations）
 - [工程师设计及格线（15分钟上手）](https://design.zenheart.site/foundations/quickstart)：8pt 间距系统、三级灰阶、CRAP 四原则极简代码实战与交互五态
 - [信息架构核心体系（IA 全景）](https://design.zenheart.site/foundations/information-architecture)：北极熊书四大系统、Dan Brown 八原则、Abby Covert 模型、Diátaxis 四象限与卡片分类
+- [站点信息架构治理与部署前门禁](https://design.zenheart.site/foundations/site-ia-governance)：跨项目通用的用户视角组织、多空间隔离、顶栏高亮覆盖、侧栏层级与结构性改动流程
 - [经典设计书籍共性提炼](https://design.zenheart.site/books/design-books)：9 本经典 → 四层认知模型（心理/原则/流程/体验），含微信读书热门划线证据
 - [UI/UX 核心术语速查表](https://design.zenheart.site/foundations/term)：Affordance、Signifier、Mental Model、Design Token、A11y 等 20+ 核心概念对账
 - [数字界面度量衡（屏幕单位全解）](https://design.zenheart.site/foundations/concept-unit)：物理/逻辑像素、DPR 视网膜渲染、跨平台单位对账（px/rem/pt/dp/epx）与流体排版

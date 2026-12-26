@@ -35,6 +35,7 @@ export default defineConfig({
         items: [
           { text: '工程师设计及格线 (15分钟及格)', link: '/foundations/quickstart' },
           { text: '信息架构核心体系 (IA 全景)', link: '/foundations/information-architecture' },
+          { text: '站点信息架构治理与部署前门禁', link: '/foundations/site-ia-governance' },
           { text: '经典设计书籍共性提炼', link: '/books/design-books' },
           { text: 'UI/UX 核心术语速查表', link: '/foundations/term' },
           { text: '数字界面度量衡 (屏幕单位)', link: '/foundations/concept-unit' },

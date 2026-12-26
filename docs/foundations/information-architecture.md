@@ -5,6 +5,8 @@ description: 经典信息架构（IA）理论全景：北极熊书四大系统�
 
 # 信息架构核心体系：从北极熊书到现代产品编排
 
+站点落地时的治理规则、多空间隔离、顶栏高亮和部署前门禁，见 [站点信息架构治理与部署前门禁](./site-ia-governance.md)。
+
 > 目标：系统性梳理信息架构（Information Architecture, IA）的核心概念、组织模式与验证工具，为数字界面的结构设计提供坚实的理论裁决依据。
 > 核心信源：*Information Architecture: For the Web and Beyond* (Rosenfeld, Morville, Arango) [S1]、Dan Brown (ASIS&T) [S2]、Abby Covert [S3]、Daniele Procida (Diátaxis) [S4]、Donna Spencer [S5]。
 

@@ -22,6 +22,7 @@
 
 - **现代研发全景与 SOP 演进**：[docs/overview/design-landscape.md](docs/overview/design-landscape.md)（研发全周期中 UI/UX 的真实定位、三代交付 SOP 演进与面向工程师的聚焦边界）。
 - **信息架构（IA）**：[docs/foundations/information-architecture.md](docs/foundations/information-architecture.md)（北极熊书四大系统、Dan Brown 八原则、Abby Covert 三元模型、Diátaxis 框架、卡片分类与树测试）。
+- **站点信息架构治理与部署前门禁**：[docs/foundations/site-ia-governance.md](docs/foundations/site-ia-governance.md)（跨项目通用：用户视角组织、多空间隔离、顶栏高亮覆盖、侧栏只表达当前位置、命名纪律，以及先差异报告再评审再改代码）。
 - **视觉组织法则**：[docs/principles/gestalt.md](docs/principles/gestalt.md)（格式塔 5 大经典原则 + 5 大现代扩展原则）。
 - **工程设计及格线**：[docs/foundations/quickstart.md](docs/foundations/quickstart.md)（8pt 间距系统、三级灰阶、CRAP 原则极简代码实战）。
 - **屏幕度量衡**：[docs/foundations/concept-unit.md](docs/foundations/concept-unit.md)（px/rem/dp/epx 跨平台对账）。
